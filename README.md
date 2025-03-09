@@ -17,9 +17,9 @@ Ensure you have the following dependencies installed:
 ### Setup
 Clone the repository and install dependencies:
 ```bash
-# Clone the repository
-git clone <repository_url>
-cd <repository_name>
+# Clone the DD-GNN
+git clone https://github.com/Ikhan-Code/DD-GNN
+cd DD-GNN
 
 # Install required dependencies
 pip install -r requirements.txt
@@ -41,17 +41,17 @@ This script will automatically execute five runs of the model and store the resu
 ├── encode_distance.py # Distance-based feature encoding
 ├── train.py           # Training, validation, and testing functions
 ├── final_5run_experiment.sh  # Script to run 5 experiments
-├── results.txt        # Stores the final experiment results
+├── experiment_results_multi_run.txt        # Stores the final experiment results
 ├── README.md          # This file
 ```
 
 ## Output
-After running the experiment, results will be stored in `results.txt` in the same repository. The file contains the performance metrics for each run, including accuracy, F1-score, precision, recall, and ROC-AUC.
+After running the experiment, results will be stored in `experiment_results_multi_run.txt` in the same repository. The file contains the performance metrics for each run, including accuracy, F1-score, precision, recall, and ROC-AUC.
 
 ## Reproducibility
-To ensure reproducibility, the script sets a fixed random seed before running the experiment:
+To ensure reproducibility, the script may set a fixed random seed before running the experiment:
 ```python
-set_seed(42)
+set_seed(42) #Any number that works well on experiment 
 ```
 This ensures that results remain consistent across multiple runs.
 
