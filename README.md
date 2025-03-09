@@ -56,8 +56,7 @@ set_seed(42) #Any number that works well on experiment
 This ensures that results remain consistent across multiple runs.
 
 ## Citation
-If you use this code in your research, please cite the appropriate sources related to Distance-Driven Graph Neural Networks and GraphSAGE.
-
+The DOI of this code is : 10.5281/zenodo.14996378
 ---
 For any issues or questions, feel free to raise an issue in the repository.
 
